@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C \"D:/video_investigation\" log --oneline -n 5)"
+    ]
+  }
+}
